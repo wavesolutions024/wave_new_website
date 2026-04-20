@@ -1,5 +1,6 @@
 import React from "react";
 import "./About.scss";
+import TwoCol from "../../comps/two_col/TwoCol";
 const About = () => {
   return (
     <>
@@ -18,7 +19,14 @@ const About = () => {
         </div>
       </div>
 
-
+       <div class="two_col_sec_parent parent">
+        <div class="two_col_sec_cont cont">
+          <div class="two_col_left"></div>
+          <div class="two_col_right">
+            
+          </div>
+        </div>
+       </div>
       
     </>
   );
