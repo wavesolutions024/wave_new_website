@@ -29,3 +29,72 @@
     }
   }
 }
+
+.two_col_sec_parent
+{
+  padding: 40px 0px;
+
+  .two_col_sec_cont{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: calc(var(--unit) * 2);
+
+    .two_col_left{
+      width: 50%;
+      height: auto;
+      background-color: red;
+    }
+
+    .two_col_right{
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: flex-start;
+      width: 50%;
+      gap: calc(var(--unit) / 2);
+
+      h1{
+        font-size: 50px;
+        line-height: 100%;
+        //  font-family: "Bebas Neue", serif;
+
+        span{
+          color: var(--accent);
+        }
+        
+      }
+
+
+    }
+  }
+
+}
+
+@media only screen and (max-width:500px){
+.pagetop{
+  .pt_cont{
+    h1{
+      font-size: 35px;
+    }
+  }
+}
+}
+
+@media only screen and (max-width:740px){
+  .two_col_sec_parent{
+
+    .two_col_sec_cont{
+      flex-direction: column;
+
+      .two_col_left{
+        width: 100%;
+        aspect-ratio: 1;
+      }
+
+      .two_col_right{
+        width: 100%;
+      }
+    }
+  }
+}

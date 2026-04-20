@@ -1,0 +1,29 @@
+.section_indi {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: calc(var(--unit) / 4);
+
+  span {
+    width: 20px;
+    height: 20px;
+    border: 1px solid var(--accent);
+    border-radius: 50%;
+    padding: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .inner_span {
+        display: flex;
+      width: 100%;
+      height: 100%;
+      background-color: var(--accent);
+      border-radius: 50%;
+    }
+  }
+
+  p{
+    font-weight: 700;
+  }
+}

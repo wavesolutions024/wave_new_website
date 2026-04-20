@@ -1,6 +1,7 @@
 import React from "react";
 import "./About.scss";
 import TwoCol from "../../comps/two_col/TwoCol";
+import SectionIndi from "../../comps/section_indi/SectionIndi";
 const About = () => {
   return (
     <>
@@ -19,15 +20,27 @@ const About = () => {
         </div>
       </div>
 
-       <div class="two_col_sec_parent parent">
+      <div class="two_col_sec_parent parent">
         <div class="two_col_sec_cont cont">
           <div class="two_col_left"></div>
           <div class="two_col_right">
-            
+            <SectionIndi />
+            <h1>
+              Who We Are & What <span>Drives Us</span>
+            </h1>
+            <p>
+              At Marko, we specialize in crafting innovative digital marketing
+              strategies that drive real business growth. Our about ensures your
+              brand stays ahead in the competitive digital landscape.
+            </p>
+            <p style={{marginTop:"10px"}}  >
+              Get to know the passionate team behind the strategies, the values
+              that guide us, and the mission that fuels our growth.
+            </p>
+           
           </div>
         </div>
-       </div>
-      
+      </div>
     </>
   );
 };
